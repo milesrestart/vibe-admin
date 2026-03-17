@@ -1,0 +1,45 @@
+import request from '@/utils/request'
+import { parseStrEmpty } from "@/utils/ruoyi";
+
+// 查询会员列表
+export function listMember(query) {
+  return request({
+    url: '/member/list',
+    method: 'get',
+    params: query
+  })
+}
+
+// 查询会员详情
+export function getMember(id) {
+  return request({
+    url: '/member/' + parseStrEmpty(id),
+    method: 'get'
+  })
+}
+
+// 新增会员
+export function addMember(data) {
+  return request({
+    url: '/member',
+    method: 'post',
+    data: data
+  })
+}
+
+// 修改会员
+export function updateMember(data) {
+  return request({
+    url: '/member',
+    method: 'put',
+    data: data
+  })
+}
+
+// 删除会员
+export function delMember(id) {
+  return request({
+    url: '/member/' + id,
+    method: 'delete'
+  })
+}

@@ -1,57 +1,58 @@
-export default {
+﻿export default {
   /**
-   * 网页标题
+   * 缃戦〉鏍囬
    */
   title: import.meta.env.VITE_APP_TITLE,
 
   /**
-   * 侧边栏主题 深色主题theme-dark，浅色主题theme-light
+   * 渚ц竟鏍忎富棰?娣辫壊涓婚theme-dark锛屾祬鑹蹭富棰榯heme-light
    */
   sideTheme: 'theme-dark',
 
   /**
-   * 是否系统布局配置
+   * 鏄惁绯荤粺甯冨眬閰嶇疆
    */
   showSettings: true,
 
   /**
-   * 菜单导航模式 1、纯左侧 2、混合（左侧+顶部） 3、纯顶部
+   * 鑿滃崟瀵艰埅妯″紡 1銆佺函宸︿晶 2銆佹贩鍚堬紙宸︿晶+椤堕儴锛?3銆佺函椤堕儴
    */
   navType: 1,
 
   /**
-   * 是否显示 tagsView
+   * 鏄惁鏄剧ず tagsView
    */
   tagsView: true,
   
   /**
-   * 显示页签图标
+   * 鏄剧ず椤电鍥炬爣
    */
   tagsIcon: false,
 
   /**
-   * 是否固定头部
+   * 鏄惁鍥哄畾澶撮儴
    */
   fixedHeader: true,
 
   /**
-   * 是否显示logo
+   * 鏄惁鏄剧ずlogo
    */
   sidebarLogo: true,
 
   /**
-   * 是否显示动态标题
+   * 鏄惁鏄剧ず鍔ㄦ€佹爣棰?
    */
   dynamicTitle: false,
 
   /**
-   * 是否显示底部版权
+   * 鏄惁鏄剧ず搴曢儴鐗堟潈
    */
   footerVisible: false,
 
   /**
-   * 底部版权文本内容
+   * 搴曢儴鐗堟潈鏂囨湰鍐呭
    */
-  footerContent: 'Copyright © 2018-2026 RuoYi. All Rights Reserved.'
+  footerContent: 'Copyright 2018-2026 vibe. All Rights Reserved.'
 }
+
 
