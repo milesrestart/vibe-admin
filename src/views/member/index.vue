@@ -63,6 +63,12 @@
       <el-table-column label="ID" align="center" prop="id" width="90" />
       <el-table-column label="用户名" align="center" prop="username" />
       <el-table-column label="昵称" align="center" prop="nickname" />
+      <el-table-column label="头像" align="center" width="90">
+        <template #default="scope">
+          <image-preview v-if="scope.row.avatar" :src="scope.row.avatar" :width="34" :height="34" />
+          <span v-else>-</span>
+        </template>
+      </el-table-column>
       <el-table-column label="手机号" align="center" prop="phone" width="140" />
       <el-table-column label="邮箱" align="center" prop="email" :show-overflow-tooltip="true" />
       <el-table-column label="性别" align="center" width="90">
@@ -122,8 +128,8 @@
             </el-form-item>
           </el-col>
           <el-col :span="12">
-            <el-form-item label="头像URL" prop="avatar">
-              <el-input v-model="form.avatar" placeholder="请输入头像URL" />
+            <el-form-item label="头像" prop="avatar">
+              <image-upload v-model="form.avatar" :limit="1" :file-size="5" action="/business/storage/file/upload" />
             </el-form-item>
           </el-col>
           <el-col :span="12">
